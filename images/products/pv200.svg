@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3152a7" />
+      <stop offset="100%" stop-color="#8cb8dd" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="40" fill="url(#grad)" />
+  <text x="50%" y="50%" fill="#ffffff" font-family="Poppins, Arial, sans-serif" font-size="72" font-weight="600" text-anchor="middle" dominant-baseline="middle">PV200</text>
+</svg>
