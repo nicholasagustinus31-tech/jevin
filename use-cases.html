@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studi Kasus Bluetti | Jevindo Indonesia</title>
+  <meta name="description" content="Lihat implementasi Bluetti oleh Jevindo untuk rumah, kantor, UMKM, event, dan camping.">
+  <meta name="keywords" content="Studi kasus Bluetti Indonesia, backup daya rumah, power station event">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:title" content="Studi Kasus Bluetti">
+  <meta property="og:description" content="Inspirasi proyek energi bersih dengan Bluetti dari Jevindo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.jevindo.id/use-cases.html">
+  <meta property="og:image" content="https://www.jevindo.id/images/og-default.svg">
+  <link rel="canonical" href="https://www.jevindo.id/use-cases.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.jevindo.id/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Use Cases",
+        "item": "https://www.jevindo.id/use-cases.html"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <a class="logo" href="index.html">Jevindo</a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="use-cases.html">Use Cases</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Buka menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="Anda di sini">
+      <a href="index.html">Home</a> › <span>Use Cases</span>
+    </nav>
+
+    <section class="section" aria-labelledby="daftar-kasus">
+      <div class="section-heading">
+        <h1 id="daftar-kasus">Portofolio Implementasi Bluetti</h1>
+        <p>Inspirasi proyek energi terbarukan dan cadangan daya dengan Bluetti oleh Jevindo untuk berbagai sektor.</p>
+      </div>
+      <div class="filter-bar" data-filter-bar>
+        <button class="filter-btn is-active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="rumah">Rumah</button>
+        <button class="filter-btn" data-filter="kantor">Kantor</button>
+        <button class="filter-btn" data-filter="umkm">UMKM</button>
+        <button class="filter-btn" data-filter="event">Event</button>
+        <button class="filter-btn" data-filter="camping">Camping</button>
+      </div>
+      <div class="masonry" data-use-cases></div>
+    </section>
+  </main>
+
+  <div class="lightbox" data-lightbox>
+    <button type="button" aria-label="Tutup lightbox">×</button>
+    <div data-lightbox-content></div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a class="logo" href="index.html" style="color:#fff;">Jevindo</a>
+        <p>Distributor resmi Bluetti Indonesia dengan dukungan konsultasi energi dan instalasi panel surya.</p>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>WhatsApp: <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a></p>
+        <p>Email: <a href="mailto:hello@jevindo.id">hello@jevindo.id</a></p>
+        <p>Alamat: Jl. Boulevard Raya No. 8, Jakarta Utara</p>
+      </div>
+      <div>
+        <h4>Link Cepat</h4>
+        <ul>
+          <li><a href="products.html">Produk</a></li>
+          <li><a href="contact.html">Hubungi Kami</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Jam Operasional</h4>
+        <p>Senin - Jumat: 09.00 - 18.00</p>
+        <p>Sabtu: 09.00 - 15.00</p>
+        <p>Minggu & Hari Libur: Janji Temu</p>
+      </div>
+    </div>
+    <p class="legal">© <span id="copyright-year"></span> Jevindo.</p>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/6281234567890?text=Halo%20Jevindo" target="_blank" rel="noopener" aria-label="Chat WhatsApp Jevindo">💬</a>
+  <button class="scroll-top" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js" defer></script>
+  <script src="https://www.google.com/recaptcha/api.js?render=reCAPTCHA_site_key_placeholder" defer></script>
+  <script src="js/main.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

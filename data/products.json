@@ -1,0 +1,295 @@
+{
+  "powerStations": [
+    {
+      "id": "eb3a",
+      "name": "Bluetti EB3A",
+      "category": "Power Station",
+      "image": "images/products/eb3a.svg",
+      "capacityWh": 268,
+      "outputW": 600,
+      "surgeW": 1200,
+      "ports": ["2x AC", "2x DC5521", "2x USB-A", "1x USB-C 100W", "Car Port"],
+      "rechargeMethods": ["AC 220V", "Solar Panel", "Car Cigarette Lighter"],
+      "rechargeTime": "AC 220V: ±1.5 jam | Solar 200W: ±2 jam",
+      "weight": "4.6 kg",
+      "dimensions": "25.5 x 18.0 x 18.3 cm",
+      "highlights": ["UPS 20ms", "App Control", "Mode Silent"],
+      "useCases": ["Router", "Laptop", "Lampu Darurat"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20EB3A",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20daya%20untuk%20Bluetti%20EB3A"
+    },
+    {
+      "id": "ac60",
+      "name": "Bluetti AC60",
+      "category": "Power Station",
+      "image": "images/products/ac60.svg",
+      "capacityWh": 403,
+      "outputW": 600,
+      "surgeW": 1200,
+      "ports": ["2x AC", "1x DC5521", "1x Car Port", "2x USB-A", "1x USB-C 100W"],
+      "rechargeMethods": ["AC 220V", "Solar Panel", "Car"],
+      "rechargeTime": "AC 220V: ±1.5 jam | Solar 200W: ±3.5 jam",
+      "weight": "9.1 kg",
+      "dimensions": "29 x 20.5 x 23.4 cm",
+      "highlights": ["IP65 Tahan Debu", "Ekspansi B80", "Smart App"],
+      "useCases": ["Peralatan Camping", "Pompa Air Mini", "Laptop"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20AC60",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20daya%20untuk%20Bluetti%20AC60"
+    },
+    {
+      "id": "ac180",
+      "name": "Bluetti AC180",
+      "category": "Power Station",
+      "image": "images/products/ac180.svg",
+      "capacityWh": 1152,
+      "outputW": 1800,
+      "surgeW": 2700,
+      "ports": ["4x AC", "1x Car Port", "2x DC5521", "4x USB-A", "1x USB-C 100W"],
+      "rechargeMethods": ["AC 220V", "PV 500W", "Car", "Generator"],
+      "rechargeTime": "AC Turbo: ±45 menit hingga 80%",
+      "weight": "16.4 kg",
+      "dimensions": "42 x 28 x 31.5 cm",
+      "highlights": ["Cadangan Rumah", "App Control", "UPS"],
+      "useCases": ["Kulkas Mini", "Perangkat Medis Ringan", "Peralatan Kantor"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20AC180",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20daya%20untuk%20Bluetti%20AC180"
+    },
+    {
+      "id": "ac200max",
+      "name": "Bluetti AC200MAX",
+      "category": "Power Station",
+      "image": "images/products/ac200max.svg",
+      "capacityWh": 2048,
+      "outputW": 2200,
+      "surgeW": 4800,
+      "ports": ["4x AC", "1x RV", "12x DC/USB"],
+      "rechargeMethods": ["AC 220V", "PV 900W", "Car", "Generator"],
+      "rechargeTime": "AC Dual 1000W: ±2 jam",
+      "weight": "28.1 kg",
+      "dimensions": "49.6 x 30 x 38.6 cm",
+      "highlights": ["Modular hingga 8192Wh", "UPS 20ms", "Dual Charging"],
+      "useCases": ["Rumah", "UMKM", "Studio"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20AC200MAX",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20daya%20untuk%20Bluetti%20AC200MAX"
+    },
+    {
+      "id": "ac300-b300",
+      "name": "Bluetti AC300 + B300",
+      "category": "Power Station",
+      "image": "images/products/ac300-b300.svg",
+      "capacityWh": 3072,
+      "outputW": 3000,
+      "surgeW": 6000,
+      "ports": ["4x AC", "1x RV 30A", "24x DC/USB"],
+      "rechargeMethods": ["AC 3000W", "PV 2400W", "Car", "Generator"],
+      "rechargeTime": "AC 3000W: ±1.5 jam",
+      "weight": "37.6 kg (AC300) + 36.1 kg (B300)",
+      "dimensions": "51.8 x 32.5 x 35.8 cm (AC300)",
+      "highlights": ["Expandable hingga 12.288Wh", "Split Phase 240V", "Smart Home Panel"],
+      "useCases": ["Rumah Premium", "Event", "Sistem Backup"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20AC300%20%2B%20B300",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20daya%20untuk%20Bluetti%20AC300%20%2B%20B300"
+    },
+    {
+      "id": "ac500-b300s",
+      "name": "Bluetti AC500 + B300S",
+      "category": "Power Station",
+      "image": "images/products/ac500-b300s.svg",
+      "capacityWh": 3072,
+      "outputW": 5000,
+      "surgeW": 10000,
+      "ports": ["6x AC", "1x RV 30A", "24x DC/USB"],
+      "rechargeMethods": ["AC 5000W", "PV 3000W", "Car", "Generator"],
+      "rechargeTime": "AC 5000W: ±1 jam",
+      "weight": "30 kg (AC500) + 38 kg (B300S)",
+      "dimensions": "52 x 32 x 35 cm (AC500)",
+      "highlights": ["Modular 18.432Wh", "Split Phase 240V", "App Control"],
+      "useCases": ["Rumah Besar", "Fasilitas Medis", "Industri Ringan"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20AC500%20%2B%20B300S",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20daya%20untuk%20Bluetti%20AC500%20%2B%20B300S"
+    }
+  ],
+  "solarPanels": [
+    {
+      "id": "pv120",
+      "name": "Bluetti PV120",
+      "category": "Solar Panel",
+      "image": "images/products/pv120.svg",
+      "powerW": 120,
+      "efficiency": "23%",
+      "foldedSize": "53.3 x 47 x 6.5 cm",
+      "unfoldedSize": "165.2 x 47 x 2.5 cm",
+      "weight": "5.7 kg",
+      "highlights": ["Portabel", "Waterproof IP54", "Konektor MC4"],
+      "compatible": ["EB3A", "AC60", "AC180"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20PV120",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20panel%20surya%20PV120"
+    },
+    {
+      "id": "pv200",
+      "name": "Bluetti PV200",
+      "category": "Solar Panel",
+      "image": "images/products/pv200.svg",
+      "powerW": 200,
+      "efficiency": "23.4%",
+      "foldedSize": "59 x 63 x 6.5 cm",
+      "unfoldedSize": "226.5 x 59 x 2.5 cm",
+      "weight": "7.3 kg",
+      "highlights": ["ETFE Coating", "Tahan UV", "Portabel"],
+      "compatible": ["AC60", "AC180", "AC200MAX"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20PV200",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20panel%20surya%20PV200"
+    },
+    {
+      "id": "pv350",
+      "name": "Bluetti PV350",
+      "category": "Solar Panel",
+      "image": "images/products/pv350.svg",
+      "powerW": 350,
+      "efficiency": "23.4%",
+      "foldedSize": "90 x 63.5 x 8.8 cm",
+      "unfoldedSize": "240 x 90 x 2.5 cm",
+      "weight": "13.9 kg",
+      "highlights": ["Sel Monocrystalline", "Tahan Air IP65", "Konektor MC4"],
+      "compatible": ["AC180", "AC200MAX", "AC300"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20PV350",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20panel%20surya%20PV350"
+    }
+  ],
+  "batteryModules": [
+    {
+      "id": "b230",
+      "name": "Bluetti B230",
+      "category": "Battery Module",
+      "image": "images/products/b230.svg",
+      "capacityWh": 2048,
+      "outputPorts": ["1x USB-A", "1x USB-C 100W", "1x Car Port"],
+      "weight": "21.8 kg",
+      "dimensions": "42 x 28 x 23 cm",
+      "highlights": ["Chemistry LiFePO4", "6000 Siklus", "Kompatibel AC200MAX"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20B230",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20modul%20baterai%20B230"
+    },
+    {
+      "id": "b300",
+      "name": "Bluetti B300",
+      "category": "Battery Module",
+      "image": "images/products/b300.svg",
+      "capacityWh": 3072,
+      "outputPorts": ["1x USB-A", "1x USB-C 100W", "1x Car Port"],
+      "weight": "36.1 kg",
+      "dimensions": "52 x 32 x 27 cm",
+      "highlights": ["LiFePO4", "3500+ Siklus", "Kompatibel AC300/AC500"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20B300",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20modul%20baterai%20B300"
+    },
+    {
+      "id": "b300s",
+      "name": "Bluetti B300S",
+      "category": "Battery Module",
+      "image": "images/products/b300s.svg",
+      "capacityWh": 3072,
+      "outputPorts": ["1x USB-A", "1x USB-C 100W", "1x Car Port"],
+      "weight": "38 kg",
+      "dimensions": "52 x 32 x 27 cm",
+      "highlights": ["Pemanasan Aktif", "Kompatibel AC500", "LiFePO4"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Bluetti%20B300S",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20modul%20baterai%20B300S"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "mc4-cable",
+      "name": "Kabel MC4 Bluetti",
+      "category": "Aksesori",
+      "image": "images/products/mc4-cable.svg",
+      "highlights": ["Konektor MC4 ke XT90", "Kabel 3m", "Outdoor Ready"],
+      "compatible": ["Semua panel PV Bluetti"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Kabel%20MC4%20Bluetti",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20aksesori%20Kabel%20MC4"
+    },
+    {
+      "id": "trolley",
+      "name": "Trolley Bluetti",
+      "category": "Aksesori",
+      "image": "images/products/trolley.svg",
+      "highlights": ["Rangka Baja", "Roda Kokoh", "Pegangan Lipat"],
+      "compatible": ["AC200MAX", "AC300", "AC500"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Trolley%20Bluetti",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20aksesori%20Trolley"
+    },
+    {
+      "id": "dc-light",
+      "name": "Lampu DC Portable",
+      "category": "Aksesori",
+      "image": "images/products/dc-light.svg",
+      "highlights": ["Hemat Energi", "3 Mode Terang", "Plug-and-Play"],
+      "compatible": ["EB3A", "AC60", "AC180"],
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20membeli%20Lampu%20DC%20Portable",
+      "consultLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20butuh%20konsultasi%20aksesori%20Lampu%20DC"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "home-essential",
+      "name": "Paket Rumah Tangguh",
+      "items": ["AC200MAX", "B230", "PV350"],
+      "capacityWh": 6144,
+      "recommendedLoad": "Kulkas, TV, Router, Lampu LED 8 jam",
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20memesan%20Paket%20Rumah%20Tangguh"
+    },
+    {
+      "id": "business-backup",
+      "name": "Paket Backup Bisnis",
+      "items": ["AC300 + B300", "PV350 x2"],
+      "capacityWh": 12288,
+      "recommendedLoad": "Kasir POS, CCTV, Lampu, Pendingin 6 jam",
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20memesan%20Paket%20Backup%20Bisnis"
+    },
+    {
+      "id": "outdoor-adventure",
+      "name": "Paket Petualangan Outdoor",
+      "items": ["AC60", "PV120"],
+      "capacityWh": 403,
+      "recommendedLoad": "Kamera, Drone, Lampu Camping 10 jam",
+      "buyLink": "https://wa.me/6281234567890?text=Halo%20Jevindo,%20saya%20ingin%20memesan%20Paket%20Petualangan%20Outdoor"
+    }
+  ],
+  "comparison": [
+    {
+      "model": "EB3A",
+      "capacityWh": 268,
+      "outputW": 600,
+      "weight": "4.6 kg",
+      "bestFor": "Perangkat darurat & mobile"
+    },
+    {
+      "model": "AC60",
+      "capacityWh": 403,
+      "outputW": 600,
+      "weight": "9.1 kg",
+      "bestFor": "Camping & workstation mobile"
+    },
+    {
+      "model": "AC180",
+      "capacityWh": 1152,
+      "outputW": 1800,
+      "weight": "16.4 kg",
+      "bestFor": "Rumah & kantor kecil"
+    },
+    {
+      "model": "AC200MAX",
+      "capacityWh": 2048,
+      "outputW": 2200,
+      "weight": "28.1 kg",
+      "bestFor": "Rumah & UMKM"
+    },
+    {
+      "model": "AC300 + B300",
+      "capacityWh": 3072,
+      "outputW": 3000,
+      "weight": "73.7 kg",
+      "bestFor": "Backup skala besar"
+    }
+  ]
+}
